@@ -35,7 +35,7 @@ app.get('/createTable', (req, res) => {
     let sql = 'CREATE TABLE IF NOT EXISTS items(id int AUTO_INCREMENT, name VARCHAR(255), PRIMARY KEY(id))';
     db.query(sql, (err, result) => {
         if (err) throw err;
-        res.send('Items table created...');
+        res.send('Items table created now...');
     });
 });
 
@@ -45,7 +45,7 @@ app.post('/addItem', (req, res) => {
     let sql = 'INSERT INTO items SET ?';
     db.query(sql, item, (err, result) => {
         if (err) throw err;
-        res.send('Item added...');
+        res.send('Item added now...');
     });
 });
 
